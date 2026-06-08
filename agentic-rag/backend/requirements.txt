@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+langchain
+langgraph
+qdrant-client
+openai
+pydantic
+pydantic-settings
+sqlalchemy
+psycopg2-binary
+python-multipart
+unstructured
+pymupdf
+python-docx
+openpyxl
+redis
